@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20monobank-dark_side-000000?style=for-the-badge" alt="monobank" />
+  <img src="https://img.shields.io/badge/%F0%9F%90%B1%20monobank-dark_side-000000?style=for-the-badge" alt="monobank" />
 </p>
 
 <p align="center">
