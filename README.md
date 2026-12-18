@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/monobank-dark_side-000000?style=for-the-badge" alt="monobank" />
+  <img src="https://img.shields.io/badge/%F0%9F%90%88%E2%80%8D%E2%AC%9B%20monobank-dark_side-000000?style=for-the-badge" alt="monobank" />
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
 </p>
 
-### Before
+<h3 align="center">Before</h3>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/%D0%A1%D1%96%D0%BB%D1%8C%D0%BF%D0%BE-tech_lead-F37021?style=flat-square" alt="Сільпо" />
   <img src="https://img.shields.io/badge/Rozetka-frontend_lead-00A046?style=flat-square" alt="Rozetka" />
   <img src="https://img.shields.io/badge/Mastercard-frontend-EB001B?style=flat-square&logo=mastercard&logoColor=white" alt="Mastercard" />
