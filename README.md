@@ -1,7 +1,7 @@
 <h1 align="center">Eugene Rusakov</h1>
 
 <p align="center">
-  <img width="210" src="https://img.shields.io/badge/%F0%9F%90%B1%20monobank-dark%20side-000000?style=flat-square" alt="monobank, dark side" />
+  <img width="210" src="https://img.shields.io/badge/%F0%9F%90%BE%20monobank-dark%20side-000000?style=flat-square" alt="monobank, dark side" />
 </p>
 
 <p align="center">
