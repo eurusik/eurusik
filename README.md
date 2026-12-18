@@ -1,7 +1,7 @@
 <h1 align="center">Eugene Rusakov</h1>
 
 <p align="center">
-  <img width="210" src="https://img.shields.io/badge/%F0%9F%90%BE%20monobank-dark%20side-000000?style=flat-square" alt="monobank, dark side" />
+  <img width="210" src="https://img.shields.io/badge/monobank-dark%20side-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPGVsbGlwc2UgY3g9IjYiIGN5PSIxMCIgcng9IjIuMiIgcnk9IjIuOCIvPjxlbGxpcHNlIGN4PSIxMCIgY3k9IjUuNSIgcng9IjIuMiIgcnk9IjIuOSIvPjxlbGxpcHNlIGN4PSIxNCIgY3k9IjUuNSIgcng9IjIuMiIgcnk9IjIuOSIvPjxlbGxpcHNlIGN4PSIxOCIgY3k9IjEwIiByeD0iMi4yIiByeT0iMi44Ii8%2BPHBhdGggZD0iTTEyIDExLjVjLTMgMC02IDMuNi02IDYuMyAwIDEuNyAxLjMgMi43IDIuOSAyLjcgMS4zIDAgMi0uNyAzLjEtLjdzMS44LjcgMy4xLjdjMS42IDAgMi45LTEgMi45LTIuNyAwLTIuNy0zLTYuMy02LTYuM3oiLz48L3N2Zz4K" alt="monobank, dark side" />
 </p>
 
 <p align="center">
