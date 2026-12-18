@@ -1,11 +1,11 @@
 <h1 align="center">Eugene Rusakov</h1>
 
 <p align="center">
-  12+ years building frontends
+  <img width="210" src="https://img.shields.io/badge/%F0%9F%90%B1%20monobank-dark%20side-000000?style=flat-square" alt="monobank, dark side" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%90%B1%20monobank-dark_side-000000?style=for-the-badge" alt="monobank" />
+  12+ years building frontends
 </p>
 
 <p align="center">
@@ -19,13 +19,8 @@
 <h3 align="center">Before</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%D0%A1%D1%96%D0%BB%D1%8C%D0%BF%D0%BE-tech_lead-F37021?style=flat-square" alt="Сільпо" />
-  <img src="https://img.shields.io/badge/Rozetka-frontend_lead-00A046?style=flat-square" alt="Rozetka" />
-  <img src="https://img.shields.io/badge/Mastercard-frontend-EB001B?style=flat-square&logo=mastercard&logoColor=white" alt="Mastercard" />
-  <img src="https://img.shields.io/badge/Electronic_Arts-software_engineer-000000?style=flat-square&logo=ea&logoColor=white" alt="Electronic Arts" />
-</p>
-
-<p align="center">
-  <a href="https://eurusik.tech"><img src="https://img.shields.io/badge/eurusik.tech-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="eurusik.tech" /></a>
-  <a href="https://www.linkedin.com/in/eugene-rusakov-27606352/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/%D0%A1%D1%96%D0%BB%D1%8C%D0%BF%D0%BE-tech%20lead-2D333B?style=flat-square&labelColor=444C56" alt="Сільпо, tech lead" />
+  <img src="https://img.shields.io/badge/Rozetka-frontend%20lead-2D333B?style=flat-square&labelColor=444C56" alt="Rozetka, frontend lead" />
+  <img src="https://img.shields.io/badge/Mastercard-frontend-2D333B?style=flat-square&labelColor=444C56&logo=mastercard&logoColor=white" alt="Mastercard, frontend" />
+  <img src="https://img.shields.io/badge/Electronic%20Arts-software%20engineer-2D333B?style=flat-square&labelColor=444C56&logo=ea&logoColor=white" alt="Electronic Arts, software engineer" />
 </p>
